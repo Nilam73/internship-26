@@ -1,0 +1,13 @@
+.header{
+    background-color: rgba(82, 79, 79, 0.537);
+    height:60px;
+    width:100%;
+    color: black;
+    text-align: center;
+    justify-content: space-between;
+    border: 1px solid black;
+    position: sticky;
+    margin: 0;
+    padding:0;
+
+}
